@@ -1,3 +1,10 @@
 [build]
   command = "npm run build"
   publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Without the explicit plugin, Git-based builds can skip the Next.js adapter and publish zero functions (404).
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
