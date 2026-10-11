@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+build
+.env*.local
+.env
+*.tsbuildinfo
+next-env.d.ts
+.netlify
+.vercel
+scripts/.cache
+.cursor/hooks/state
